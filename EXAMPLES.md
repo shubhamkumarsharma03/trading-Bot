@@ -38,14 +38,14 @@ python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price
 
 Expected terminal output (example):
 
-![](assets/sell.png)
+![](assets/output.png)
 
 Or textual form (matching image):
 
 Logs
 
 - Runtime logs (requests, responses, and errors) are written to `logs/trading.log` and also printed to console.
-- Example log entries were added to [trading_bot/logs/trading.log](trading_bot/logs/trading.log) for reference.
+- Example log entries were added to [logs/trading.log](logs/trading.log) for reference.
 
 Notes
 

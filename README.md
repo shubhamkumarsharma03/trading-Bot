@@ -13,7 +13,7 @@ This project is a lightweight, production-inspired CLI trading bot that can plac
 Project structure
 
 ```bash
-trading_bot/
+.
 ├── bot/
 │   ├── __init__.py
 │   ├── client.py
@@ -22,10 +22,13 @@ trading_bot/
 │   └── logging_config.py
 ├── logs/
 │   └── trading.log
+├── assets/
+│   └── output.png
 ├── cli.py
 ├── .env.example
 ├── requirements.txt
 ├── README.md
+├── EXAMPLES.md
 └── .gitignore
 ```
 
@@ -94,13 +97,12 @@ Logging
 - The logger includes timestamp, level, module and message.
 - Requests and responses are logged at INFO level; exceptions at ERROR.
 
-```bash
-Powershell
-Get-Content trading_bot\logs\trading.log -Tail 50 -Wait
+```powershell
+Get-Content logs\trading.log -Tail 50 -Wait
 ```
+
 ```bash
-Bash
-tail -n 50 trading_bot/logs/trading.log
+tail -n 50 logs/trading.log
 ```
 
 Successful run (example)
